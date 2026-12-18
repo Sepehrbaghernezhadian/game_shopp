@@ -6,3 +6,7 @@ def prod(request, id):
     return render(request, 'product-details.html', {
         'product': product
     })
+from django.shortcuts import render
+
+def anjammidam_page(request):
+    return render(request, 'anjammidam.html')
