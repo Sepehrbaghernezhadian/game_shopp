@@ -48,3 +48,10 @@ Game Shop is an e-commerce website designed for browsing and purchasing video ga
 **Sepehr Baghernezhadian**
 
 Python & Django Web Developer
+## Screenshots
+
+### Homepage
+![Homepage](screenshots/Screenshot%202026-12-23%20002702.png)
+
+### Shop Page
+![Shop Page](screenshots/Screenshot%202026-12-23%20004731.png)
