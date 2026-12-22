@@ -4,7 +4,7 @@ A modern online gaming store developed using Python and Django.
 
 ## About the Project
 
-Game Shop is an e-commerce website designed for browsing and purchasing video games. The project provides a user-friendly interface and essential online shopping features.
+Game Shop is an e-commerce website designed for browsing and purchasing video games. It provides a user-friendly shopping experience with essential features for managing products and online orders.
 
 ## Technologies Used
 
@@ -20,38 +20,33 @@ Game Shop is an e-commerce website designed for browsing and purchasing video ga
 
 - User registration and authentication
 - Game catalog and product categories
-- Product details
+- Product details and descriptions
 - Shopping cart
 - Online store management
 - Responsive design
+- User-friendly interface
 
-## Screenshots
+## Project Preview
 
-### Homepage
+Explore the design and interface of Game Shop through the following screenshots.
 
-![Homepage](screenshots/homepage.png)
+### 01. Homepage
 
-### Shop Page
+The main landing page of the gaming store.
 
-![Shop Page](screenshots/shop.png)
+![Game Shop Homepage](screenshots/Screenshot%202026-12-23%20002702.png)
 
-### Product Details
+### 02. Game Store
 
-![Product Details](screenshots/product-details.png)
+Browse available games and explore the product catalog.
 
-### Login Page
+![Game Store](screenshots/Screenshot%202026-12-23%20004731.png)
 
-![Login Page](screenshots/login.png)
+---
 
 ## Developer
 
 **Sepehr Baghernezhadian**
 
 Python & Django Web Developer
-## Screenshots
 
-### Homepage
-![Homepage](screenshots/Screenshot%202026-12-23%20002702.png)
-
-### Shop Page
-![Shop Page](screenshots/Screenshot%202026-12-23%20004731.png)
